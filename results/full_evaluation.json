@@ -1052,8 +1052,8 @@
     "missing_cells": 2692
   },
   "meta": {
-    "timestamp": "2026-02-24 20:37:26",
-    "elapsed_seconds": 11.7,
+    "timestamp": "2026-04-03 17:41:34",
+    "elapsed_seconds": 17.5,
     "primary_metric": "MedAPE = median(|pred - actual| / |actual| \u00d7 100) over held-out cells",
     "primary_holdout": "per-model leave-50%-out, 3 folds, seed=42",
     "MedianAE_note": "MedianAE = median(|pred - actual|) in raw score points",
